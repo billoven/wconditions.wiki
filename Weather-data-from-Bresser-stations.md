@@ -14,5 +14,6 @@ From Weather Underground, data sent by Bresser Weather Station, can be gather vi
 
 # Architecture of the solution
 ## Architecture Schema
-![image](https://user-images.githubusercontent.com/39865282/229469391-3e89c106-3b9e-447d-a847-5c95fb6dde8b.png)
+![image](https://user-images.githubusercontent.com/39865282/229475191-fc471a06-4f5c-4072-b68a-98ec237f0a66.png)
+
 
