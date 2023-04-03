@@ -25,5 +25,4 @@ Creation of an account has been done on wearterunderground site with refrencing 
 
 ## Weather Data in Weather Underground
 
-## Weather data in Wunderground
 
