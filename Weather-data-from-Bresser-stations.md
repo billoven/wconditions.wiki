@@ -13,3 +13,6 @@ As there is no way to get data automatically in Bresser WS, the only way is to g
 From Weather Underground, data sent by Bresser Weather Station, can be gather via an API, then stored on a local server in a DataBase and used to make desired Weather metrics.
 
 # Architecture of the solution
+## Architecture Schema
+![image](https://user-images.githubusercontent.com/39865282/229469391-3e89c106-3b9e-447d-a847-5c95fb6dde8b.png)
+
