@@ -16,4 +16,14 @@ From Weather Underground, data sent by Bresser Weather Station, can be gather vi
 ## Architecture Schema
 ![image](https://user-images.githubusercontent.com/39865282/229475191-fc471a06-4f5c-4072-b68a-98ec237f0a66.png)
 
+## Bresser 7-in-1 Wifi weather station 7003500 model
+This system can display the full weather information on the HD screen is ca^pable of uploading this weather data to various wheather servers than are accessed freely. It is composed of a **Wireless 7-in-1 multi-sensors** equipment and a display console. The display console and the multi-sensors weather equipment are communicating with a wireless connection at a frequency of 868 MHz.
+
+The **Display console** is connected to Wifi router through a 2.4Ghz frequency for wifi standard 802.11 b/g/h ; it supports router security type: WPA/WPA2, OPEN, WEP. It has also a built-in WI-FI with AP mode function smart device, that allows any computer (Laptop, mobile phone) to connect for configuring Wifi router, firmware upgrade, weather server for uploading weather data.
+A Station Id and a key is necessary from www.weatherunderground.com for uploading data.
+Creation of an account has been done on wearterunderground site with refrencing the Bresser product to obtain a Station ID and keys.
+
+## Weather Data in Weather Underground
+
+## Weather data in Wunderground
 
