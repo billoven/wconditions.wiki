@@ -5,3 +5,5 @@ The objective of the Weather data management project is to offer a set of servic
 * Use collected Data for providing a set of Weather Metrics/Statistics 
 
 # Context
+2 Personal weather stations ( has been deployed in Villebon-Sur-Yvette (Fr, 91) and Béthune (Fr, 62).
+* BRESSER Wifi HD Screen weather station with 7-in-1 professional sensor : [7003500](https://www.bresser.de/en/Weather-Time/BRESSER-WIFI-HD-TFT-Professional-Weather-Station-with-7-in-1-Sensor.html) 
