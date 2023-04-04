@@ -14,7 +14,7 @@ From Weather Underground, data sent by Bresser Weather Station, can be gather vi
 
 # Architecture of the solution
 ## Architecture Schema
-![image](https://user-images.githubusercontent.com/39865282/229475191-fc471a06-4f5c-4072-b68a-98ec237f0a66.png)
+![image](https://user-images.githubusercontent.com/39865282/229777743-5ef312c8-dd23-421e-ada4-f0472365504f.png)
 
 ## Bresser 7-in-1 Wifi weather station 7003500 model
 This system can display the full weather information on the HD screen is ca^pable of uploading this weather data to various wheather servers than are accessed freely. It is composed of a **Wireless 7-in-1 multi-sensors** equipment and a display console. The display console and the multi-sensors weather equipment are communicating with a wireless connection at a frequency of 868 MHz.
@@ -30,6 +30,7 @@ Device is referenced as :
 Wunderground server is acting as a Weather Data storage, Weather Metrics display and PWS data access through an API. 
 
 In our case we will use the storage and API services for our need.
+The "ID" and "Key" information are used on Bresser PWS to be able to upload data in Wunderground server.
 
 Unfortunately, Wunderground.com does not offer unrestricted access to the data of a PWS. API Keys are basically limited in use as follows:
 * A maximum of 1500 calls per day ( 1 request per mn x 24h = **1440** )
@@ -39,3 +40,4 @@ Unfortunately, Wunderground.com does not offer unrestricted access to the data o
 If the limit is exceeded, the Wunderground.com server returns obsolete or no data to myPWS. The limit can not be bypassed or deactivated.
 The current consumption can be viewed in the Wunderground.com account under [API Keys >>> Show Usage](https://www.wunderground.com/member/api-keys).
 
+## Intel Nuc local server
