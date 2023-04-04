@@ -35,9 +35,19 @@ The "ID" and "Key" information are used on Bresser PWS to be able to upload data
 Unfortunately, Wunderground.com does not offer unrestricted access to the data of a PWS. API Keys are basically limited in use as follows:
 * A maximum of 1500 calls per day ( 1 request per mn x 24h = **1440** )
 * A maximum of 30 calls per minute
+
 ![image](https://user-images.githubusercontent.com/39865282/229706285-2775c5b5-9f90-4d6e-8c1d-fc5138a201a3.png)
 
 If the limit is exceeded, the Wunderground.com server returns obsolete or no data to myPWS. The limit can not be bypassed or deactivated.
 The current consumption can be viewed in the Wunderground.com account under [API Keys >>> Show Usage](https://www.wunderground.com/member/api-keys).
 
 ## Intel Nuc local server
+The intel Nuc local server is a mini-computer that offers a wide set of services in order to manage our way all our Weather data from our various Bresser weather stations.
+Based on an Ubuntu distribution the machine is configured to offer : 
+* A local webserver (based on Apache) hosting Weather metrics dashboard
+* A mysql SQL Database for Weather data
+* Local execution capabilities for all the "WeatherScripts" (Meteoscripts) object of this Github repository.
+* Remote Mysql administration capabilities through web
+* Grafana service for displaying various Weather metrics dashboards.
+* External Secured Web services access 
+
