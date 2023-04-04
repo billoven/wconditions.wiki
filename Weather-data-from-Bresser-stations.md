@@ -52,3 +52,14 @@ Based on an Ubuntu distribution the machine is configured to offer :
 * External Secured Web services access 
 
 # Solution Functionalities description
+## Gather Weather conditions
+
+## Sending Weather data to Wunderground
+
+## Weather data storage in Wunderground
+
+## Weather data collect from Wunderground with API
+
+## Weather data transformation and Storage on local Nuc Server
+
+## 
