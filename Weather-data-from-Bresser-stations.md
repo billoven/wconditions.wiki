@@ -24,7 +24,12 @@ A Station Id and a key is necessary from www.weatherunderground.com for uploadin
 Creation of an account has been done on wearterunderground site with refrencing the Bresser product to obtain a Station ID and keys.
 
 ## Weather Data in Weather Underground
+www.wunderground.com is the Weather service choosen to host the Weather Data collected by Bresser WS. 
+Device is referenced as : 
+![image](https://user-images.githubusercontent.com/39865282/229774759-fa38508f-cdd8-4f36-8709-5a854174d3f4.png)
+Wunderground server is acting as a Weather Data storage, Weather Metrics display and PWS data access through an API. 
 
+In our case we will use the storage and API services for our need.
 
 Unfortunately, Wunderground.com does not offer unrestricted access to the data of a PWS. API Keys are basically limited in use as follows:
 * A maximum of 1500 calls per day ( 1 request per mn x 24h = **1440** )
