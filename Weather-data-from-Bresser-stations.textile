@@ -51,3 +51,4 @@ Based on an Ubuntu distribution the machine is configured to offer :
 * Grafana service for displaying various Weather metrics dashboards.
 * External Secured Web services access 
 
+# Solution Functionalities description
