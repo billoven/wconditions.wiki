@@ -63,10 +63,9 @@ Configuration:
     You can create configurations for different databases using the "db1", "db2", etc., keys.
 
 Examples:
-    1. Analyze weather data using "db1" configuration:
-        python weather_analyzer.py -c "Temperature > 25, Humidity > 80" -s "2023-01-01" -e "2023-12-31" -m 7
-
-    2. Analyze weather data using "db2" configuration:
+1. Analyze weather data using "db1" configuration:
+python weather_analyzer.py -c "Temperature > 25, Humidity > 80" -s "2023-01-01" -e "2023-12-31" -m 7
+1. Analyze weather data using "db2" configuration:
         python weather_analyzer.py -c "Pressure < 1000" -s "2023-01-01" -e "2023-12-31" -m 5
 
 Notes:
