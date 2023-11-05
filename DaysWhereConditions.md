@@ -1,5 +1,23 @@
 Weather Analyzer Script
 
+Certainly! Here's a more precise description of the objective of the script:
+
+# Objective:
+
+The "Weather Analyzer" script is designed to analyze weather data stored in a database and find consecutive days with specific weather conditions. It provides users with the ability to:
+
+1. Define Weather Conditions: Users can specify one or more weather conditions in SQL format. These conditions might include parameters such as temperature, humidity, pressure, etc., along with comparison operators like greater than, less than, or equal to.
+
+2. Set Date Range: Users can set a date range for the analysis by specifying a start date and an end date in the format YYYY-MM-DD. The script will consider weather data within this date range for analysis.
+
+3. Determine Consecutive Days: Users can specify a minimum consecutive days threshold. The script will identify and report periods where the defined weather conditions persist for at least the specified number of consecutive days.
+
+4. Analyze Weather Data: The script connects to a database, retrieves the weather data, and processes it according to the user's input conditions and date range.
+
+5. Generate Results: The script provides a summary of the analysis, including the total count of days that meet the specified conditions and, if applicable, the details of consecutive periods that meet the conditions.
+
+In summary, the primary objective of the "Weather Analyzer" script is to assist users in finding and understanding patterns of consecutive days with specific weather conditions within a given date range stored in a database. This can be valuable for weather-related research, analysis, and decision-making.
+
 Description:
     This script allows you to analyze weather data from a database to find consecutive days with specific weather conditions.
 
