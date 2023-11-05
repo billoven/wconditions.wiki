@@ -64,9 +64,9 @@ Configuration:
 
 Examples:
 1. Analyze weather data using "db1" configuration:
-python weather_analyzer.py -c "Temperature > 25, Humidity > 80" -s "2023-01-01" -e "2023-12-31" -m 7
+wc_daysWhereCondition.py -c "Temperature > 25, Humidity > 80" -s "2023-01-01" -e "2023-12-31" -m 7
 1. Analyze weather data using "db2" configuration:
-        python weather_analyzer.py -c "Pressure < 1000" -s "2023-01-01" -e "2023-12-31" -m 5
+wc_daysWhereCondition.py  -c "Pressure < 1000" -s "2023-01-01" -e "2023-12-31" -m 5
 
 Notes:
     - Replace "DATABASE_HOST", "DATABASE_USERNAME", "DATABASE_PASSWORD", "DATABASE_NAME", and "WEATHER_CONDITIONS_TABLE_NAME" with your actual database and table details in the configuration file.
