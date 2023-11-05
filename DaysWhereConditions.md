@@ -18,6 +18,8 @@ The "Weather Analyzer" script is designed to analyze weather data stored in a da
 
 In summary, the primary objective of the "Weather Analyzer" script is to assist users in finding and understanding patterns of consecutive days with specific weather conditions within a given date range stored in a database. This can be valuable for weather-related research, analysis, and decision-making.
 
+# User's manual
+
 Description:
     This script allows you to analyze weather data from a database to find consecutive days with specific weather conditions.
 
