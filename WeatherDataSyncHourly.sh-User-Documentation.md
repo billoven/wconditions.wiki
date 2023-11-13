@@ -1,7 +1,3 @@
-Certainly! Here's a short user documentation for the "WeatherDataSyncHourly.sh" script:
-
----
-
 **WeatherDataSyncHourly.sh User Documentation**
 
 **Overview:**
